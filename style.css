@@ -1,0 +1,144 @@
+/* Thème visuel ISESOD - professionnel et moderne */
+:root {
+    --primary: #0d6efd;
+    --secondary: #6c757d;
+    --bg: #f3f7fb;
+    --card: #ffffff;
+    --border: #dee2e6;
+    --text: #212529;
+    --accent: #20c997;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(160deg, #8194b1 0%, #785c5c 100%);
+    color: var(--text);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 960px;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #1e4478;
+}
+
+.card {
+    border: 1px solid var(--border);
+    border-radius: .9rem;
+    box-shadow: 0 10px 25px rgba(25, 55, 100, 0.08);
+    background: var(--card);
+}
+
+.index-page .card {
+    background: linear-gradient(145deg, #192228 0%, #c9e8ff 100%);
+    border-color: #90c8f9;
+}
+
+.card-title {
+    color: #134e88;
+    font-weight: 700;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 3px 10px rgba(13, 110, 253, 0.25);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #17202c;
+    border-color: #6890cc;
+}
+
+.btn-secondary {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+.btn-warning {
+    background-color: #f0ad4e;
+    border-color: #f0ad4e;
+    color: #1f2f3f;
+}
+
+.btn-info {
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+    color: #fff;
+}
+
+.btn {
+    border-radius: 50px;
+    padding: .5rem 1.1rem;
+}
+
+.table {
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(90deg, #738eb7 0%, #20c997 100%);
+    color: #fff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+.table tbody tr:hover {
+    background-color: rgba(32, 201, 151, 0.15);
+}
+
+.form-control,
+select.form-control,
+textarea.form-control {
+    border-radius: 0.6rem;
+    border: 1px solid #ced4da;
+    box-shadow: none;
+}
+
+.form-control:focus {
+    border-color: #20c997;
+    box-shadow: 0 0 0 0.2rem rgba(32, 201, 151, 0.3);
+}
+
+.header-box {
+    background: linear-gradient(120deg, rgba(32, 201, 151, 0.2), rgba(13, 110, 253, 0.2));
+    border-radius: .8rem;
+    border: 1px solid rgba(13, 110, 253, 0.2);
+    padding: 1.2rem;
+    margin-bottom: 1.3rem;
+}
+
+.footer-note {
+    font-size: .9rem;
+    text-align: center;
+    color: #506280;
+    margin-top: 1.2rem;
+}
+
+.receipt {
+    border-radius: 0.8rem;
+    border: 1px solid var(--border);
+    background: #fff;
+    padding: 1.4rem;
+    box-shadow: 0 8px 16px rgba(35, 80, 130, 0.09);
+}
+
+@media (max-width: 768px) {
+    .btn {
+        width: 100%;
+        margin-top: .4rem;
+    }
+    .table {
+        font-size: 0.85rem;
+    }
+}
